@@ -18,5 +18,5 @@ Some release will also have a **.pdb** file, these files are debug symbols which
 5. Launch OpenBVE, Go to Options -> Next Page -> Input Device Plugin, select **Discord RPC** and click "Enable this Input Device Plugin".
 ![image](https://user-images.githubusercontent.com/28094366/196678453-816c33c5-3ce9-4b9b-9216-ea2a2a393f11.png)
 6. Click the **Config** Button at the bottom, a new Window should pop up:  
-![image](https://user-images.githubusercontent.com/28094366/202459547-9514e357-506a-47b0-993b-db754465c5b8.png)
+![image](https://user-images.githubusercontent.com/28094366/202459952-d5521741-e657-4c03-9081-47134b189f84.png)
 7. Paste in the Application ID obtained in **Step 2.** to the textbox next to **Application ID**
