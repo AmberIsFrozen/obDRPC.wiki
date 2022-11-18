@@ -20,4 +20,4 @@ Some release will also have a **.pdb** file, these files are debug symbols which
 6. Click the **Config** Button at the bottom, a new Window should pop up:  
 ![image](https://user-images.githubusercontent.com/28094366/202459952-d5521741-e657-4c03-9081-47134b189f84.png)
 7. Paste in the Application ID obtained in **Step 2.** to the textbox next to **Application ID**  
-8. You may now head to [Configuration Screen] to start configuring your RPC.
+8. You may now head to [Configuration Screen](https://github.com/Kenny-Hui/obDRPC/wiki/Configuration-Screen) to start configuring your RPC.
