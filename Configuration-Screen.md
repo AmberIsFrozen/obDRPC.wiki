@@ -6,7 +6,7 @@ If you find this too confusing, you may download [A premade config file](https:/
 
 **2:** The `+` button represents adding a profile, and the `-` button represents deleting a profile.  
 A profile controls what each situation shows on the RPC, for example you can make one called **MTR** for playing Hong Kong MTR Routes, and another one for playing London Underground Routes, with different icons, different units or a completely different layout.  
-**You should add a profile by clicking the + button begin configuring**
+**You should have at least add 1 profile before configuring**
 
 **3:** These are a list of variables (Or placeholders), a special piece of text that will be changed dynamically when OpenBVE is actually running.  
 For example, `{speedKmh}` will be changed to your actual speed in km/h in-game.  
