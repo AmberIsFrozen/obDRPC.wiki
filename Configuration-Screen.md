@@ -1,3 +1,6 @@
+Below is an image of obDRPC Configuration Screen.  
+If you find this too confusing, you may download [A premade config file](https://github.com/Kenny-Hui/obDRPC/files/10039439/options_drpc.zip), put the xml inside to `%appdata%/OpenBve/Settings/1.5.0`, then restart OpenBVE.
+
 ![image](https://user-images.githubusercontent.com/28094366/202461021-cc1cecb9-9978-46b3-8cb7-9c54a3032629.png)  
 **1:** Your Numeric Discord Application ID, found under your application in the [Discord Developer Portal](https://discord.com/developers/applications)
 
