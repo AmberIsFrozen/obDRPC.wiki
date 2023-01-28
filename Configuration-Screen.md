@@ -18,8 +18,9 @@ To rebind these keys to something else, simply click on it, press the key combin
 
 **5:** It's just a green bar showing which context you're selecting.
 
-**6:** Self explanatory, just details that needs to be filled.  
-Note: For button text/URL, you have to fill in `Text Here|https://website.here.com` (A pipe `|` separating the displayed text and the website)
+**6:** This part has been changed slightly, on the latest version it should look something like this:  
+![image](https://user-images.githubusercontent.com/28094366/215248659-7af5293b-e14f-4d16-8cf9-4bad1ba7d0e8.png)  
+You should fill the textbox on the left, to be the text you want the button to display, then click **Set URL** to set the URL that this button will link to. (You must fill both text and url)
 
 **7:** These are the list of profiles you created. If you have multiple profiles, you can click and configure that profile.  
 You can click on your already selected profile to rename the profile.
